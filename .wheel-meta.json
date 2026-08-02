@@ -1,0 +1,19 @@
+{
+  "wheel_id": 385,
+  "structure": "umbrella",
+  "slug": "adelaidekitchenreno-com-104",
+  "project": "kitchen-renovation-adelaide-costs-8818e77be8ca93b0731e3f3ecc",
+  "parent_t1_ref": "adelaidekitchenreno-com-151",
+  "node_role": "feeder",
+  "money_target": "adelaidekitchenreno.com.au",
+  "primary_kw": "kitchen renovation adelaide costs",
+  "intended_url": "https://vercel-cloudsites-hub.vercel.app/sites-01/kitchen-renovation-adelaide-costs-8818e77be8ca93b0731e3f3ecc/",
+  "writeback_nonce": "43a60f48f5348015",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/adelaidekitchenreno-com-151/",
+      "anchor": "kitchen renovation adelaide",
+      "rel": "follow"
+    }
+  ]
+}
